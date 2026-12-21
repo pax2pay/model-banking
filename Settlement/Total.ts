@@ -66,7 +66,7 @@ export namespace Total {
 				result = Amount.sum(currency, total.outcome) == Amount.sum(currency, total.expected)
 				break
 			case "settled":
-				result = total.settled?.net == total.expected.net
+				result = total.settled?.net == isoly.Currency.add(currency, total.expected.net, total.expected.fee.scheme ?? 0)
 				break
 		}
 		return result
