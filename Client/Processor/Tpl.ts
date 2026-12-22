@@ -1,7 +1,6 @@
 import { gracely } from "gracely"
 import { http } from "cloudly-http"
 import { pax2pay } from "../../index"
-import { reports } from "../../reports"
 
 export class Tpl {
 	constructor(private readonly client: http.Client) {}
@@ -12,11 +11,9 @@ export class Tpl {
 		[start, end]: [string?, string?],
 		cursor?: string,
 		limit?: number
-	): Promise<(reports.visa.Data & { cursor?: string }) | gracely.Error> {
+	): Promise<string | gracely.Error> {
 		const search =
 			`?start=${start}&end=${end}` + `${cursor ? `&cursor=${cursor}` : ""}` + `${limit ? `&limit=${limit}` : ""}`
-		return await this.client.get<reports.visa.Data & { cursor?: string }>(
-			`/processor/${realm}-${processor}/report/quarterly${search}`
-		)
+		return await this.client.get<string>(`/processor/${realm}-${processor}/report/quarterly${search}`)
 	}
 }
