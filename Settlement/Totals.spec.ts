@@ -28,8 +28,8 @@ describe("Settlement.Totals", () => {
 		).toEqual({
 			USD: {
 				collected: { transactions: [{ net: "aaaa" }] },
-				expected: { fee: { other: 20 }, net: 5 },
-				outcome: { fee: { other: 20 }, net: 7777 },
+				expected: { fee: { other: 10 }, net: 5 },
+				outcome: { fee: { other: 10 }, net: 7777 },
 			},
 		})
 	})
@@ -40,8 +40,8 @@ describe("Settlement.Totals", () => {
 			})
 		).toEqual({
 			USD: {
-				expected: { fee: { other: 20 }, net: 5 },
-				outcome: { fee: { other: 20 }, net: 7777 },
+				expected: { fee: { other: 10 }, net: 5 },
+				outcome: { fee: { other: 10 }, net: 7777 },
 				settled: { net: 123, transactions: ["aaaa", "bbbb"] },
 			},
 		})
