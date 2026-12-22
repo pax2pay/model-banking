@@ -24,8 +24,8 @@ export namespace Amount {
 		const result = { ...addendee, fee: { ...addendee.fee } }
 		result.net = isoly.Currency.add(currency, result.net, addend.net ?? 0)
 		result.fee.other = isoly.Currency.add(currency, result.fee.other, addend.fee?.other ?? 0)
-		if (result.fee.scheme != undefined || addend.fee?.scheme != undefined) {
-			result.fee.scheme = isoly.Currency.add(currency, result.fee.scheme ?? 0, addend.fee?.scheme ?? 0)
+		if (addend.fee?.scheme != undefined) {
+			result.fee.scheme = isoly.Currency.add(currency, result.fee.scheme ?? 0, addend.fee.scheme)
 		}
 		return result
 	}
