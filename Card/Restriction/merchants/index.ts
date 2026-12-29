@@ -257,10 +257,14 @@ export const merchants = {
 	ryanair: {
 		name: "ryanair",
 		unambiguousMcc: "3246",
+		mccs: ["4511"],
+		startsWith: ["ryanair"],
 	},
 	easyjet: {
 		name: "easyjet",
 		unambiguousMcc: "3245",
+		mccs: ["4511"],
+		startsWith: ["easyjet"],
 	},
 	wizzair: {
 		name: "wizzair",
@@ -272,11 +276,13 @@ export const merchants = {
 		name: "aer lingus",
 		unambiguousMcc: "3043",
 		mccs: ["4511"],
-		startsWith: ["AER LINGUS", "AERLINGUS"],
+		startsWith: ["AER LINGUS", "AERLINGUS", "aer lingu"],
 	},
 	"air malta": {
 		name: "air malta",
 		unambiguousMcc: "3028",
+		mccs: ["4511"],
+		startsWith: ["air malta"],
 	},
 	vueling: {
 		name: "vueling",
@@ -297,10 +303,14 @@ export const merchants = {
 	"turkish air": {
 		name: "turkish air",
 		unambiguousMcc: "3047",
+		mccs: ["4511"],
+		startsWith: ["turkish airl"],
 	},
 	tap: {
 		name: "tap",
 		unambiguousMcc: "3035",
+		mccs: ["4511"],
+		startsWith: ["tap air", "tap portugal"],
 	},
 	pegasus: {
 		name: "pegasus",
@@ -311,11 +321,13 @@ export const merchants = {
 		name: "royal air maroc",
 		unambiguousMcc: "3048",
 		mccs: ["4511"],
-		startsWith: ["ram"],
+		startsWith: ["ram", "royal air ma"],
 	},
 	"qatar air": {
 		name: "qatar air",
 		unambiguousMcc: "3136",
+		mccs: ["4511"],
+		startsWith: ["qatar air"],
 	},
 	"blue island": {
 		name: "blue island",
@@ -325,41 +337,53 @@ export const merchants = {
 	klm: {
 		name: "klm",
 		unambiguousMcc: "3010",
+		mccs: ["4511"],
+		startsWith: ["klm "],
 	},
 	iberia: {
 		name: "iberia",
 		unambiguousMcc: "3102",
+		mccs: ["4511"],
+		startsWith: ["iberia "],
 	},
 	emirates: {
 		name: "emirates",
 		unambiguousMcc: "3026",
+		mccs: ["4511"],
+		startsWith: ["emirates air", "emirates-"],
 	},
 	"aegean airlines": {
 		name: "aegean airlines",
 		mccs: ["4511", "3031"],
-		startsWith: ["aegean"],
+		startsWith: ["aegean", "a3 call center"],
 	},
 	tui: {
 		name: "tui",
-		mccs: ["4722"],
-		startsWith: ["tui"],
+		mccs: ["4722", "4511"],
+		startsWith: ["tui", "thomson"],
 	},
 	"united airlines": {
 		name: "united airlines",
 		unambiguousMcc: "3000",
+		mccs: ["4511"],
+		startsWith: ["united air"],
 	},
 	"cathay pacific airlines": {
 		name: "cathay pacific airlines",
 		unambiguousMcc: "3099",
+		mccs: ["4511"],
+		startsWith: ["cathay pac"],
 	},
 	"air serbia": {
 		name: "air serbia",
 		mccs: ["4511", "3190"],
-		startsWith: ["Air Serbia"],
+		startsWith: ["Air Serbia", "jugoslav air", "jat airways"],
 	},
 	"copa air": {
 		name: "copa air",
 		unambiguousMcc: "3219",
+		mccs: ["4511"],
+		startsWith: ["copa air"],
 	},
 	"bamboo airways": {
 		name: "bamboo airways",
@@ -370,7 +394,7 @@ export const merchants = {
 		name: "latam airlines",
 		unambiguousMcc: "3052",
 		mccs: ["4511"],
-		startsWith: ["latam", "lan airlines", "lan airline"],
+		startsWith: ["latam", "lan airlines", "lan airline", "tam h2h uk"],
 	},
 	flydubai: {
 		name: "flydubai",
@@ -380,7 +404,7 @@ export const merchants = {
 	},
 	condor: {
 		name: "condor",
-		mccs: ["4511"],
+		mccs: ["4511", "4722"],
 		startsWith: ["condor"],
 	},
 	transavia: {
@@ -391,48 +415,60 @@ export const merchants = {
 	"austrian air": {
 		name: "austrian air",
 		unambiguousMcc: "3051",
-	},
-	alitalia: {
-		name: "alitalia",
-		unambiguousMcc: "3013",
+		mccs: ["4511"],
+		startsWith: ["austrian ai"],
 	},
 	"apg airlines": {
 		name: "apg airlines",
 		mccs: ["4511"],
-		startsWith: ["apg airlines"],
+		startsWith: ["apg airlines", "apg travel"],
 	},
 	"iceland air": {
 		name: "iceland air",
 		unambiguousMcc: "3050",
+		mccs: ["4511"],
+		startsWith: ["icelandair", "iceland air"],
 	},
 	flyone: {
 		name: "flyone",
 		mccs: ["5411", "4511"],
-		startsWith: ["flyone", "fly one"],
+		startsWith: ["flyone", "fly one", "www flyone"],
 	},
 	avianca: {
 		name: "avianca",
 		unambiguousMcc: "3039",
+		mccs: ["4511"],
+		startsWith: ["avianca"],
 	},
 	"brussels airlines": {
 		name: "brussels airlines",
 		unambiguousMcc: "3029",
+		mccs: ["4511"],
+		startsWith: ["brussels air", "brusselsair"],
 	},
 	saudia: {
 		name: "saudia",
 		unambiguousMcc: "3014",
+		mccs: ["4511"],
+		startsWith: ["saudia", "saudi arabian"],
 	},
 	aeromexico: {
 		name: "aeromexico",
 		unambiguousMcc: "3076",
+		mccs: ["4511"],
+		startsWith: ["aeromexico"],
 	},
 	"gulf air": {
 		name: "gulf air",
 		unambiguousMcc: "3040",
+		mccs: ["4511"],
+		startsWith: ["gulf air"],
 	},
 	"ethiopian airlines": {
 		name: "ethiopian airlines",
 		unambiguousMcc: "3294",
+		mccs: ["4511"],
+		startsWith: ["ethiopian air"],
 	},
 	"egypt air": {
 		name: "egypt air",
@@ -469,20 +505,25 @@ export const merchants = {
 	"sky express": {
 		name: "sky express",
 		mccs: ["4511"],
-		startsWith: ["sky express"],
+		startsWith: ["sky express", "krhtikes aeroporikes"],
 	},
 	"air canada": {
 		name: "air canada",
 		unambiguousMcc: "3009",
+		mccs: ["4511"],
+		startsWith: ["air canada"],
 	},
 	"philippine airlines": {
 		name: "philippine airlines",
 		unambiguousMcc: "3022",
+		mccs: ["4511"],
+		startsWith: ["philippine air", "philipp air"],
 	},
 	"south african airlink": {
 		name: "south african airlink",
 		mccs: ["4511"],
-		startsWith: ["south african"],
+		startsWith: ["south african", "airlink"],
+		contains: ["dpo*airlink"],
 	},
 	"air benelux": {
 		name: "air benelux",
@@ -492,15 +533,19 @@ export const merchants = {
 	tunisair: {
 		name: "tunisair",
 		unambiguousMcc: "3049",
+		mccs: ["4511"],
+		startsWith: ["tunis air", "tunisair     tu cmsmyp", "tunisair     tu iqjjdu", "tunisair     tu jbcikw"],
 	},
 	lufthansa: {
 		name: "lufthansa",
 		unambiguousMcc: "3008",
+		mccs: ["4511"],
+		startsWith: ["lufthansa", "deutsche lufthansa", "deutsche luf "],
 	},
 	"corendon airlines": {
 		name: "corendon airlines",
 		mccs: ["4511", "4722"],
-		contains: ["CORENDON"],
+		contains: ["CORENDON", "api coren"],
 	},
 	"uganda airlines": {
 		name: "uganda airlines",
@@ -510,27 +555,38 @@ export const merchants = {
 	"freebird airlines": {
 		name: "freebird airlines",
 		mccs: ["4511", "7399", "4789"],
+		startsWith: ["hurkus hava", "iyzico      *freebirdairl"],
 		contains: ["freebirdairline"],
 	},
 	"kenya airway": {
 		name: "kenya airway",
 		unambiguousMcc: "3295",
+		mccs: ["4511"],
+		startsWith: ["kenya air"],
 	},
 	"kuwait air": {
 		name: "kuwait air",
 		unambiguousMcc: "3038",
+		mccs: ["4511"],
+		startsWith: ["kuwait air"],
 	},
 	"british airways": {
 		name: "british airways",
 		unambiguousMcc: "3005",
+		mccs: ["4511"],
+		startsWith: ["british airw", "british a "],
 	},
 	"czech airlines": {
 		name: "czech airlines",
 		unambiguousMcc: "3217",
+		mccs: ["4511"],
+		startsWith: ["czech air", "csa air"],
 	},
 	"lot polish airlines": {
 		name: "lot polish airlines",
 		unambiguousMcc: "3182",
+		mccs: ["4511"],
+		startsWith: ["lot polish", "lot internet", "lot ccent"],
 	},
 	volotea: {
 		name: "volotea",
@@ -551,34 +607,40 @@ export const merchants = {
 		name: "sas",
 		unambiguousMcc: "3016",
 		mccs: ["4121"],
-		startsWith: ["sas", "SCANDINAVIAN"],
+		startsWith: ["sas vagnat", "SCANDINAVIAN"],
 	},
 	qantas: {
 		name: "qantas",
 		unambiguousMcc: "3012",
+		mccs: ["4511"],
+		startsWith: ["qantas"],
 	},
 	"air india": {
 		name: "air india",
 		unambiguousMcc: "3020",
+		mccs: ["4511"],
+		startsWith: ["air india"],
 	},
 	"air europa": {
 		name: "air europa",
 		mccs: ["4511"],
-		startsWith: ["air europa"],
+		startsWith: ["air europa", "airita01"],
 	},
 	"royal jordanian": {
 		name: "royal jordanian",
-		mccs: ["4511"],
-		startsWith: ["royal jord", "ALIA - THE", "ALIA-THE"],
+		mccs: ["4511", "4789"],
+		startsWith: ["royal jord", "ALIA - THE", "ALIA-THE", "alia royal jordanian", "alia-royal jordanian"],
 	},
 	"virgin atlantic": {
 		name: "virgin atlantic",
 		unambiguousMcc: "3144",
+		mccs: ["4511"],
+		startsWith: ["virgin atl"],
 	},
 	flexflight: {
 		name: "flexflight",
 		mccs: ["4511"],
-		startsWith: ["flexflight"],
+		startsWith: ["flexflight", "w2 flexflig"],
 	},
 	rwandair: {
 		name: "rwandair",
@@ -593,10 +655,14 @@ export const merchants = {
 	"american air": {
 		name: "american air",
 		unambiguousMcc: "3001",
+		mccs: ["4511"],
+		startsWith: ["american air"],
 	},
 	"pakistan international airlines": {
 		name: "pakistan international airlines",
 		unambiguousMcc: "3024",
+		mccs: ["4511"],
+		startsWith: ["pakistan int"],
 	},
 	"singapore airlines": {
 		name: "singapore airlines",
@@ -607,10 +673,14 @@ export const merchants = {
 	"delta air lines": {
 		name: "delta air lines",
 		unambiguousMcc: "3058",
+		mccs: ["4511"],
+		startsWith: ["delta air"],
 	},
 	"croatia airlines": {
 		name: "croatia airlines",
 		unambiguousMcc: "3088",
+		mccs: ["4511"],
+		startsWith: ["croatia air"],
 	},
 	"air asia": {
 		name: "air asia",
@@ -621,6 +691,8 @@ export const merchants = {
 	"hawaiian airlines": {
 		name: "hawaiian airlines",
 		unambiguousMcc: "3196",
+		mccs: ["4511"],
+		startsWith: ["hawaiian air"],
 	},
 	"oman air": {
 		name: "oman air",
@@ -637,6 +709,8 @@ export const merchants = {
 	"middle east airlines": {
 		name: "middle east airlines",
 		unambiguousMcc: "3175",
+		mccs: ["4511"],
+		startsWith: ["middle east air"],
 	},
 	"logan air": {
 		name: "logan air",
@@ -662,18 +736,26 @@ export const merchants = {
 	"spirit air": {
 		name: "spirit air",
 		unambiguousMcc: "3260",
+		mccs: ["4511"],
+		startsWith: ["spirit air"],
 	},
 	"air france": {
 		name: "air france",
 		unambiguousMcc: "3007",
+		mccs: ["4511"],
+		startsWith: ["air france"],
 	},
 	"malaysia airlines": {
 		name: "malaysia airlines",
 		unambiguousMcc: "3100",
+		mccs: ["4511"],
+		startsWith: ["malaysia airlines", "malay air"],
 	},
 	finnair: {
 		name: "finnair",
 		unambiguousMcc: "3042",
+		mccs: ["4511"],
+		startsWith: ["finnair"],
 	},
 	"swiss air": {
 		name: "swiss air",
@@ -730,25 +812,30 @@ export const merchants = {
 	"azerbaijan airlines": {
 		name: "azerbaijan airlines",
 		mccs: ["4511"],
-		startsWith: ["AZERBAIJAN"],
+		startsWith: ["AZERBAIJAN", "azal"],
 	},
 	"air dolomiti": {
 		name: "air dolomiti",
 		mccs: ["4511"],
-		startsWith: ["Air Dolomiti"],
+		startsWith: ["Air Dolomiti", "airdolomiti"],
 	},
 	"bangkok airways": {
 		name: "bangkok airways",
 		mccs: ["4511"],
 		startsWith: ["BANGKOK AIRW"],
+		contains: ["bangkokairways"],
 	},
 	"china airlines": {
 		name: "china airlines",
 		unambiguousMcc: "3078",
+		mccs: ["4511"],
+		startsWith: ["china airl"],
 	},
 	"china eastern airlines": {
 		name: "china eastern airlines",
 		unambiguousMcc: "3206",
+		mccs: ["4511"],
+		startsWith: ["china east"],
 	},
 	"eva air": {
 		name: "eva air",
@@ -759,6 +846,8 @@ export const merchants = {
 	"jetstar airways": {
 		name: "jetstar airways",
 		unambiguousMcc: "3079",
+		mccs: ["4511"],
+		startsWith: ["jetstar"],
 	},
 	"km malta airlines": {
 		name: "km malta airlines",
@@ -767,8 +856,9 @@ export const merchants = {
 	},
 	"ita airways": {
 		name: "ita airways",
+		unambiguousMcc: "3013",
 		mccs: ["4511"],
-		startsWith: ["Airita"],
+		startsWith: ["ita airw", "alitalia", "www.itaspa", "ita spa", "ita sp "],
 	},
 	"china southern airlines": {
 		name: "china southern airlines",
@@ -787,7 +877,7 @@ export const merchants = {
 	},
 	"air baltic": {
 		name: "air baltic",
-		mccs: ["4511"],
+		mccs: ["4511", "3304"],
 		startsWith: ["Air Baltic", "Airbaltic"],
 	},
 	ajet: {
@@ -798,7 +888,7 @@ export const merchants = {
 	flynorse: {
 		name: "flynorse",
 		mccs: ["4511"],
-		startsWith: ["FLYNORSE"],
+		startsWith: ["FLYNORSE", "norse atlantic", "n0 norse", "z0 norse"],
 	},
 	"hainan air": {
 		name: "hainan air",
@@ -820,10 +910,14 @@ export const merchants = {
 	"gol airlines": {
 		name: "gol airlines",
 		unambiguousMcc: "3247",
+		mccs: ["4511"],
+		startsWith: ["gol linhas", "gol airl"],
 	},
 	"azul brazilian airlines": {
 		name: "azul brazilian airlines",
 		unambiguousMcc: "3300",
+		mccs: ["4511"],
+		startsWith: ["azul linhas", "azul braz"],
 	},
 	flysafair: {
 		name: "flysafair",
@@ -833,10 +927,14 @@ export const merchants = {
 	"air mauritius": {
 		name: "air mauritius",
 		unambiguousMcc: "3298",
+		mccs: ["4511"],
+		startsWith: ["air mauritius"],
 	},
 	"alaska airlines": {
 		name: "alaska airlines",
 		unambiguousMcc: "3256",
+		mccs: ["4511"],
+		startsWith: ["alaska air"],
 	},
 	"allegiant air": {
 		name: "allegiant air",
@@ -851,11 +949,13 @@ export const merchants = {
 	"boliviana de aviacion": {
 		name: "boliviana de aviacion",
 		mccs: ["4511"],
-		startsWith: ["BOLIVIANA"],
+		startsWith: ["BOLIVIANA", "boa          ob"],
 	},
 	"caribbean airlines": {
 		name: "caribbean airlines",
 		unambiguousMcc: "3234",
+		mccs: ["4511"],
+		startsWith: ["caribbean air"],
 	},
 	"vietnam air": {
 		name: "vietnam air",
@@ -865,6 +965,8 @@ export const merchants = {
 	"air algerie": {
 		name: "air algerie",
 		unambiguousMcc: "3021",
+		mccs: ["4511"],
+		startsWith: ["air algerie"],
 	},
 	aeroitalia: {
 		name: "aeroitalia",
@@ -874,26 +976,38 @@ export const merchants = {
 	"southwest airlines": {
 		name: "southwest airlines",
 		unambiguousMcc: "3066",
+		mccs: ["4511"],
+		startsWith: ["southwest air"],
 	},
 	"sun country airlines": {
 		name: "sun country airlines",
 		unambiguousMcc: "3069",
+		mccs: ["4511"],
+		startsWith: ["sun country air"],
 	},
 	luxair: {
 		name: "luxair",
 		unambiguousMcc: "3146",
+		mccs: ["4511"],
+		startsWith: ["luxair"],
 	},
 	"air arabia": {
 		name: "air arabia",
 		unambiguousMcc: "3236",
+		mccs: ["4511"],
+		startsWith: ["air arabia"],
 	},
 	tarom: {
 		name: "tarom",
 		unambiguousMcc: "3297",
+		mccs: ["4511"],
+		startsWith: ["tarom "],
 	},
 	wideroe: {
 		name: "wideroe",
 		unambiguousMcc: "3299",
+		mccs: ["4511"],
+		startsWith: ["wideroe"],
 	},
 	"blue air": {
 		name: "blue air",
@@ -908,21 +1022,25 @@ export const merchants = {
 	"air transat": {
 		name: "air transat",
 		mccs: ["4511"],
+		startsWith: ["airtran a "],
 		contains: ["air transat"],
 	},
 	vietjet: {
 		name: "vietjet",
-		mccs: ["4511"],
+		mccs: ["4511", "4722"],
+		startsWith: ["vj web ticket", "vj app ticket"],
 		contains: ["vietjet"],
 	},
 	volaris: {
 		name: "volaris",
 		mccs: ["4511"],
 		startsWith: ["volaris"],
+		contains: ["transp volaris"],
 	},
 	"uzbekistan airways": {
 		name: "uzbekistan airways",
 		mccs: ["4511"],
+		startsWith: ["uzairways.com"],
 		contains: ["uzbekistan"],
 	},
 	"trans anguilla airways": {
@@ -948,6 +1066,7 @@ export const merchants = {
 	"danish air transport": {
 		name: "danish air transport",
 		mccs: ["4511"],
+		startsWith: ["dat dk ", "dat  bsp", "dat eur"],
 		contains: ["danish air transport", "dat.dk"],
 	},
 	jambojet: {
@@ -963,6 +1082,7 @@ export const merchants = {
 	indigo: {
 		name: "indigo",
 		mccs: ["4511"],
+		startsWith: ["central wing, ground f"],
 		contains: ["indigo", "interglobe aviation"],
 	},
 	neos: {
@@ -983,6 +1103,7 @@ export const merchants = {
 	"salam air": {
 		name: "salam air",
 		mccs: ["4511"],
+		startsWith: ["salamair"],
 		contains: ["salam air"],
 	},
 	spicejet: {
@@ -997,7 +1118,7 @@ export const merchants = {
 	},
 	"olympic air": {
 		name: "olympic air",
-		mccs: ["4511"],
+		mccs: ["4511", "3031"],
 		contains: ["olympic"],
 	},
 	airlink: {
@@ -1009,6 +1130,372 @@ export const merchants = {
 		name: "thomas cook airlines",
 		mccs: ["4511"],
 		startsWith: ["thomas co"],
+	},
+	"mavi gok airlines": {
+		name: "mavi gok airlines",
+		mccs: ["4511"],
+		startsWith: ["mavi gok"],
+	},
+	"flair airlines": {
+		name: "flair airlines",
+		mccs: ["4511"],
+		startsWith: ["flair dir"],
+	},
+	"cyprus airways": {
+		name: "cyprus airways",
+		mccs: ["4511"],
+		startsWith: ["cyprus airways"],
+	},
+	"amapola flyg": {
+		name: "amapola flyg",
+		mccs: ["4511"],
+		startsWith: ["amapola flyg"],
+	},
+	lufttransport: {
+		name: "lufttransport",
+		mccs: ["4789"],
+		startsWith: ["lufttransport"],
+	},
+	"air cairo": {
+		name: "air cairo",
+		mccs: ["4511"],
+		startsWith: ["aircairo", "air cairo"],
+	},
+	"cebu pacific": {
+		name: "cebu pacific",
+		mccs: ["3072"],
+		startsWith: ["cebu air", "cebu pacifi"],
+	},
+	scoot: {
+		name: "scoot",
+		mccs: ["4511"],
+		startsWith: ["scoot pte"],
+		contains: ["flyscoot"],
+	},
+	"air astana": {
+		name: "air astana",
+		mccs: ["3068", "4511"],
+		startsWith: ["air astana"],
+	},
+	"air caraibes": {
+		name: "air caraibes",
+		mccs: ["4511"],
+		startsWith: ["air caraibes"],
+	},
+	"air montenegro": {
+		name: "air montenegro",
+		mccs: ["4511"],
+		startsWith: ["airmontenegro"],
+	},
+	"air seychelles": {
+		name: "air seychelles",
+		mccs: ["3266"],
+		startsWith: ["air seychell"],
+	},
+	animawings: {
+		name: "animawings",
+		mccs: ["4511"],
+		startsWith: ["anima wings"],
+		contains: ["animawings"],
+	},
+	"asiana airlines": {
+		name: "asiana airlines",
+		mccs: ["3098"],
+		startsWith: ["asiana air"],
+	},
+	"avia.md": {
+		name: "avia.md",
+		mccs: ["4511"],
+		startsWith: ["www avia md"],
+		contains: ["avia.md"],
+	},
+	"azores airlines": {
+		name: "azores airlines",
+		mccs: ["4511"],
+		startsWith: ["sata internacional", "azores airlines", "sata azores", "sata internatio"],
+	},
+	"cambodia angkor air": {
+		name: "cambodia angkor air",
+		mccs: ["4511"],
+		startsWith: ["cambodia angkor air"],
+	},
+	"dan air": {
+		name: "dan air",
+		mccs: ["4511"],
+		startsWith: ["dan air "],
+		contains: ["ntp*danair"],
+	},
+	"fiji airways": {
+		name: "fiji airways",
+		mccs: ["4511"],
+		startsWith: ["fiji airways"],
+	},
+	"georgian airways": {
+		name: "georgian airways",
+		mccs: ["4511"],
+		startsWith: ["georgian airways", "georgian-air"],
+		contains: ["georgian-airways"],
+	},
+	"intercaribbean airways": {
+		name: "intercaribbean airways",
+		mccs: ["4511"],
+		startsWith: ["intercaribbe", "intercaribbo"],
+	},
+	"juneyao airlines": {
+		name: "juneyao airlines",
+		mccs: ["4511"],
+		contains: ["juneyao"],
+	},
+	"laser airlines": {
+		name: "laser airlines",
+		mccs: ["4511"],
+		startsWith: ["laser airlines"],
+	},
+	"nile air": {
+		name: "nile air",
+		mccs: ["4511"],
+		startsWith: ["nile air"],
+	},
+	"penzance helicopters": {
+		name: "penzance helicopters",
+		mccs: ["4789"],
+		startsWith: ["penzance helicopters"],
+	},
+	"sky airline": {
+		name: "sky airline",
+		mccs: ["4511"],
+		startsWith: ["sky airline"],
+	},
+	skyalps: {
+		name: "skyalps",
+		mccs: ["4511"],
+		startsWith: ["skyalps"],
+	},
+	smartwings: {
+		name: "smartwings",
+		mccs: ["4511"],
+		startsWith: ["smartwings"],
+		contains: ["www.smartwings"],
+	},
+	"t'way air": {
+		name: "t'way air",
+		mccs: ["4511"],
+		startsWith: ["t-way air", "t'way air", "t way air"],
+	},
+	"virgin australia": {
+		name: "virgin australia",
+		mccs: ["4511"],
+		startsWith: ["virgin au", "virgin australia"],
+	},
+	airborneo: {
+		name: "airborneo",
+		mccs: ["4511"],
+		startsWith: ["airborneo-ec"],
+	},
+	"avios group (agl) limited": {
+		name: "avios group (agl) limited",
+		mccs: ["8999"],
+		startsWith: ["avios group eur"],
+	},
+	"batik air malaysia": {
+		name: "batik air malaysia",
+		mccs: ["4511"],
+		startsWith: ["doku*batik air malaysi"],
+	},
+	blade: {
+		name: "blade",
+		mccs: ["4789"],
+		startsWith: ["blade nce-mcm"],
+	},
+	"cabo verde airlines": {
+		name: "cabo verde airlines",
+		mccs: ["4511"],
+		startsWith: ["cabo verde"],
+	},
+	"centrum air": {
+		name: "centrum air",
+		mccs: ["4511"],
+		startsWith: ["centrumair"],
+	},
+	"cinnamon air": {
+		name: "cinnamon air",
+		mccs: ["4511"],
+		startsWith: ["cinnamon air - ipg - u", "cinnamon air-ipg-usd"],
+	},
+	"corsair international": {
+		name: "corsair international",
+		mccs: ["4511"],
+		startsWith: ["corsair"],
+	},
+	"costa rica green airways": {
+		name: "costa rica green airways",
+		mccs: ["4511"],
+		startsWith: ["costa rica green"],
+	},
+	dat: {
+		name: "dat",
+		mccs: ["4511"],
+		startsWith: ["dat          dx"],
+	},
+	"denver air connection": {
+		name: "denver air connection",
+		mccs: ["4511"],
+		startsWith: ["denver air connection"],
+	},
+	"divi divi air": {
+		name: "divi divi air",
+		mccs: ["4722"],
+		startsWith: ["divi divi air n.v."],
+	},
+	"edelweiss air": {
+		name: "edelweiss air",
+		mccs: ["4511"],
+		startsWith: ["edelweiss air ag"],
+	},
+	euroairlines: {
+		name: "euroairlines",
+		mccs: ["4511"],
+		startsWith: ["euroairlines"],
+	},
+	finistair: {
+		name: "finistair",
+		mccs: ["4511"],
+		startsWith: ["finistair"],
+	},
+	firefly: {
+		name: "firefly",
+		mccs: ["4511"],
+		startsWith: ["*firefly", "firefly", "fly firefly sdn bhd"],
+	},
+	fly540: {
+		name: "fly540",
+		mccs: ["4511"],
+		startsWith: ["pesapal-fivefortyavi"],
+	},
+	flyarystan: {
+		name: "flyarystan",
+		mccs: ["4511"],
+		startsWith: ["internet flyarystan"],
+	},
+	flynas: {
+		name: "flynas",
+		mccs: ["4511"],
+		startsWith: ["flynas company"],
+	},
+	"frontier airlines": {
+		name: "frontier airlines",
+		mccs: ["3132"],
+		startsWith: ["frontier ai"],
+	},
+	"garuda indonesia": {
+		name: "garuda indonesia",
+		mccs: ["3103"],
+		startsWith: ["garuda indon", "garudawebeur"],
+	},
+	"japan airlines": {
+		name: "japan airlines",
+		mccs: ["4511"],
+		startsWith: ["japan airlines domestic"],
+	},
+	jettime: {
+		name: "jettime",
+		mccs: ["4722"],
+		startsWith: ["paxport jettime"],
+	},
+	jsx: {
+		name: "jsx",
+		mccs: ["4722"],
+		startsWith: ["jsx air"],
+	},
+	"la compagnie": {
+		name: "la compagnie",
+		mccs: ["4511"],
+		startsWith: ["la compagnie", "lacompagnie.com"],
+	},
+	"leav aviation": {
+		name: "leav aviation",
+		mccs: ["4511"],
+		startsWith: ["leav.com"],
+	},
+	"liat (2020) limited": {
+		name: "liat (2020) limited",
+		mccs: ["4511"],
+		startsWith: ["liat (2020) ltd"],
+	},
+	peach: {
+		name: "peach",
+		mccs: ["4511"],
+		startsWith: ["peach aviation limited"],
+	},
+	"porter airlines": {
+		name: "porter airlines",
+		mccs: ["4511"],
+		startsWith: ["porter airlines"],
+	},
+	skytrans: {
+		name: "skytrans",
+		mccs: ["4511"],
+		startsWith: ["skytrans"],
+	},
+	"skyup airlines (skyup mt)": {
+		name: "skyup airlines (skyup mt)",
+		mccs: ["4722"],
+		startsWith: ["nnt*skyup aero"],
+	},
+	"sterling airways (aleutian airways)": {
+		name: "sterling airways (aleutian airways)",
+		mccs: ["4511"],
+		startsWith: ["sterling airways dba aleu"],
+	},
+	"sunrise airways": {
+		name: "sunrise airways",
+		mccs: ["4511"],
+		startsWith: ["sunrise"],
+	},
+	"surinam airways": {
+		name: "surinam airways",
+		mccs: ["3129"],
+		startsWith: ["surinam air"],
+	},
+	"tashi air (bhutan airlines)": {
+		name: "tashi air (bhutan airlines)",
+		mccs: ["4511"],
+		startsWith: ["raz*tashi air private l"],
+	},
+	"thai lion air": {
+		name: "thai lion air",
+		mccs: ["4511"],
+		startsWith: ["www.2c2p.com*thai lion ai"],
+	},
+	transnusa: {
+		name: "transnusa",
+		mccs: ["4511"],
+		startsWith: ["dei*transnusa"],
+	},
+	"trinity airways": {
+		name: "trinity airways",
+		mccs: ["4511"],
+		startsWith: ["tway air"],
+	},
+	"twin jet": {
+		name: "twin jet",
+		mccs: ["4511"],
+		startsWith: ["twin jet"],
+	},
+	"us-bangla airlines": {
+		name: "us-bangla airlines",
+		mccs: ["4511"],
+		startsWith: ["us-bangla airlines"],
+	},
+	"viva aerobus": {
+		name: "viva aerobus",
+		mccs: ["4511"],
+		startsWith: ["vivaaerob"],
+	},
+	"westwind air service": {
+		name: "westwind air service",
+		mccs: ["7991"],
+		startsWith: ["fh* westwind air servi"],
 	},
 	"aman at sea": {
 		name: "aman at sea",
