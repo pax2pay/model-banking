@@ -2,11 +2,23 @@
 	{
 		"name": "Ryanair",
 		"unambiguousMcc": 3246,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"ryanair"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Easyjet",
 		"unambiguousMcc": 3245,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"easyjet"
+		],
 		"category": "Flight"
 	},
 	{
@@ -17,7 +29,10 @@
 			3835
 		],
 		"category": "Flight",
-		"contains": "wizz"
+		"contains": "wizz",
+		"excludes": [
+			"vueling"
+		]
 	},
 	{
 		"name": "Aer Lingus",
@@ -28,12 +43,19 @@
 		"category": "Flight",
 		"startsWith": [
 			"AER LINGUS",
-			"AERLINGUS"
+			"AERLINGUS",
+			"aer lingu"
 		]
 	},
 	{
 		"name": "Air Malta",
 		"unambiguousMcc": 3028,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"air malta"
+		],
 		"category": "Flight"
 	},
 	{
@@ -63,11 +85,24 @@
 	{
 		"name": "Turkish Air",
 		"unambiguousMcc": 3047,
-		"category": "Flight"
+		"category": "Flight",
+		"mccs": [
+			"4511"
+		],
+		"startsWith": [
+			"turkish airl"
+		]
 	},
 	{
 		"name": "TAP",
 		"unambiguousMcc": 3035,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"tap air",
+			"tap portugal"
+		],
 		"category": "Flight"
 	},
 	{
@@ -89,12 +124,22 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"ram"
+			"ram",
+			"royal air ma"
+		],
+		"excludes": [
+			"ramen"
 		]
 	},
 	{
 		"name": "Qatar Air",
 		"unambiguousMcc": 3136,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"qatar air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -109,16 +154,35 @@
 	{
 		"name": "KLM",
 		"unambiguousMcc": 3010,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"klm "
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Iberia",
 		"unambiguousMcc": 3102,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"iberia "
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Emirates",
 		"unambiguousMcc": 3026,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"emirates air",
+			"emirates-"
+		],
 		"category": "Flight"
 	},
 	{
@@ -128,22 +192,46 @@
 			3031
 		],
 		"category": "Flight",
-		"startsWith": "aegean"
+		"startsWith": [
+			"aegean",
+			"a3 call center"
+		]
 	},
 	{
 		"name": "TUI",
-		"mccs": 4722,
+		"mccs": [
+			4722,
+			"4511"
+		],
 		"category": "Flight",
-		"startsWith": "tui"
+		"startsWith": [
+			"tui",
+			"thomson"
+		],
+		"excludes": [
+			"massage"
+		]
 	},
 	{
 		"name": "United Airlines",
 		"unambiguousMcc": 3000,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"united air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Cathay Pacific Airlines",
 		"unambiguousMcc": 3099,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"cathay pac"
+		],
 		"category": "Flight"
 	},
 	{
@@ -154,12 +242,20 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"Air Serbia"
+			"Air Serbia",
+			"jugoslav air",
+			"jat airways"
 		]
 	},
 	{
 		"name": "Copa Air",
 		"unambiguousMcc": 3219,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"copa air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -176,7 +272,8 @@
 		"startsWith": [
 			"latam",
 			"lan airlines",
-			"lan airline"
+			"lan airline",
+			"tam h2h uk"
 		]
 	},
 	{
@@ -190,7 +287,10 @@
 	},
 	{
 		"name": "Condor",
-		"mccs": 4511,
+		"mccs": [
+			4511,
+			4722
+		],
 		"category": "Flight",
 		"startsWith": "condor"
 	},
@@ -207,24 +307,35 @@
 	{
 		"name": "Austrian Air",
 		"unambiguousMcc": 3051,
-		"category": "Flight"
-	},
-	{
-		"name": "Alitalia",
-		"unambiguousMcc": 3013,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"austrian ai"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "APG Airlines",
-		"mccs": 4511,
+		"mccs": [
+			4511
+		],
 		"category": "Flight",
 		"startsWith": [
-			"apg airlines"
+			"apg airlines",
+			"apg travel"
 		]
 	},
 	{
 		"name": "Iceland Air",
 		"unambiguousMcc": 3050,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"icelandair",
+			"iceland air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -236,37 +347,76 @@
 		"category": "Flight",
 		"startsWith": [
 			"flyone",
-			"fly one"
+			"fly one",
+			"www flyone"
 		]
 	},
 	{
 		"name": "Avianca",
 		"unambiguousMcc": 3039,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"avianca"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Brussels Airlines",
 		"unambiguousMcc": 3029,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"brussels air",
+			"brusselsair"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Saudia",
 		"unambiguousMcc": 3014,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"saudia",
+			"saudi arabian"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Aeromexico",
 		"unambiguousMcc": 3076,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"aeromexico"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Gulf Air",
 		"unambiguousMcc": 3040,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"gulf air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Ethiopian Airlines",
 		"unambiguousMcc": 3294,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"ethiopian air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -328,26 +478,50 @@
 	},
 	{
 		"name": "Sky Express",
-		"mccs": 4511,
+		"mccs": [
+			4511
+		],
 		"category": "Flight",
-		"startsWith": "sky express"
+		"startsWith": [
+			"sky express",
+			"krhtikes aeroporikes"
+		]
 	},
 	{
 		"name": "Air Canada",
 		"unambiguousMcc": 3009,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"air canada"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Philippine Airlines",
 		"unambiguousMcc": 3022,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"philippine air",
+			"philipp air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "South African Airlink",
-		"mccs": 4511,
+		"mccs": [
+			4511
+		],
 		"category": "Flight",
 		"startsWith": [
-			"south african"
+			"south african",
+			"airlink"
+		],
+		"contains": [
+			"dpo*airlink"
 		]
 	},
 	{
@@ -361,11 +535,28 @@
 	{
 		"name": "Tunisair",
 		"unambiguousMcc": 3049,
-		"category": "Flight"
+		"category": "Flight",
+		"mccs": [
+			"4511"
+		],
+		"startsWith": [
+			"tunis air",
+			"tunisair     tu cmsmyp",
+			"tunisair     tu iqjjdu",
+			"tunisair     tu jbcikw"
+		]
 	},
 	{
 		"name": "Lufthansa",
 		"unambiguousMcc": 3008,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"lufthansa",
+			"deutsche lufthansa",
+			"deutsche luf "
+		],
 		"category": "Flight"
 	},
 	{
@@ -375,7 +566,13 @@
 			4511,
 			4722
 		],
-		"contains": "CORENDON"
+		"contains": [
+			"CORENDON",
+			"api coren"
+		],
+		"excludes": [
+			"bkg*"
+		]
 	},
 	{
 		"name": "Uganda Airlines",
@@ -393,31 +590,69 @@
 		"category": "Flight",
 		"contains": [
 			"freebirdairline"
+		],
+		"startsWith": [
+			"hurkus hava",
+			"iyzico      *freebirdairl"
 		]
 	},
 	{
 		"name": "Kenya Airway",
 		"unambiguousMcc": 3295,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"kenya air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Kuwait Air",
 		"unambiguousMcc": 3038,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"kuwait air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "British Airways",
 		"unambiguousMcc": 3005,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"british airw",
+			"british a "
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Czech Airlines",
 		"unambiguousMcc": 3217,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"czech air",
+			"csa air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "LOT Polish Airlines",
 		"unambiguousMcc": 3182,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"lot polish",
+			"lot internet",
+			"lot ccent"
+		],
 		"category": "Flight"
 	},
 	{
@@ -458,18 +693,30 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"sas",
+			"sas vagnat",
 			"SCANDINAVIAN"
 		]
 	},
 	{
 		"name": "Qantas",
 		"unambiguousMcc": 3012,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"qantas"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Air India",
 		"unambiguousMcc": 3020,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"air india"
+		],
 		"category": "Flight"
 	},
 	{
@@ -477,30 +724,45 @@
 		"mccs": 4511,
 		"category": "Flight",
 		"startsWith": [
-			"air europa"
+			"air europa",
+			"airita01"
 		]
 	},
 	{
 		"name": "Royal Jordanian",
-		"mccs": 4511,
+		"mccs": [
+			4511,
+			"4789"
+		],
 		"category": "Flight",
 		"startsWith": [
 			"royal jord",
 			"ALIA - THE",
-			"ALIA-THE"
+			"ALIA-THE",
+			"alia royal jordanian",
+			"alia-royal jordanian"
 		]
 	},
 	{
 		"name": "Virgin Atlantic",
 		"unambiguousMcc": 3144,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"virgin atl"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "FlexFlight",
-		"mccs": 4511,
+		"mccs": [
+			4511
+		],
 		"category": "Flight",
 		"startsWith": [
-			"flexflight"
+			"flexflight",
+			"w2 flexflig"
 		]
 	},
 	{
@@ -522,11 +784,23 @@
 	{
 		"name": "American Air",
 		"unambiguousMcc": 3001,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"american air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Pakistan International Airlines",
 		"unambiguousMcc": 3024,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"pakistan int"
+		],
 		"category": "Flight"
 	},
 	{
@@ -543,11 +817,23 @@
 	{
 		"name": "Delta Air Lines",
 		"unambiguousMcc": 3058,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"delta air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Croatia Airlines",
 		"unambiguousMcc": 3088,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"croatia air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -569,6 +855,12 @@
 	{
 		"name": "Hawaiian Airlines",
 		"unambiguousMcc": 3196,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"hawaiian air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -595,6 +887,12 @@
 	{
 		"name": "Middle East Airlines",
 		"unambiguousMcc": 3175,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"middle east air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -628,21 +926,46 @@
 	{
 		"name": "Spirit Air",
 		"unambiguousMcc": 3260,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"spirit air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Air France",
 		"unambiguousMcc": 3007,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"air france"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Malaysia Airlines",
 		"unambiguousMcc": 3100,
-		"category": "Flight"
+		"category": "Flight",
+		"mccs": [
+			"4511"
+		],
+		"startsWith": [
+			"malaysia airlines",
+			"malay air"
+		]
 	},
 	{
 		"name": "Finnair",
 		"unambiguousMcc": 3042,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"finnair"
+		],
 		"category": "Flight"
 	},
 	{
@@ -756,7 +1079,8 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"AZERBAIJAN"
+			"AZERBAIJAN",
+			"azal"
 		]
 	},
 	{
@@ -766,7 +1090,8 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"Air Dolomiti"
+			"Air Dolomiti",
+			"airdolomiti"
 		]
 	},
 	{
@@ -777,16 +1102,31 @@
 		"category": "Flight",
 		"startsWith": [
 			"BANGKOK AIRW"
+		],
+		"contains": [
+			"bangkokairways"
 		]
 	},
 	{
 		"name": "China Airlines",
 		"unambiguousMcc": 3078,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"china airl"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "China Eastern Airlines",
 		"unambiguousMcc": 3206,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"china east"
+		],
 		"category": "Flight"
 	},
 	{
@@ -803,6 +1143,12 @@
 	{
 		"name": "Jetstar Airways",
 		"unambiguousMcc": 3079,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"jetstar"
+		],
 		"category": "Flight"
 	},
 	{
@@ -817,13 +1163,21 @@
 	},
 	{
 		"name": "ITA Airways",
+		"previousNames": [
+			"Alitalia"
+		],
+		"unambiguousMcc": 3013,
 		"mccs": [
 			4511
 		],
-		"category": "Flight",
 		"startsWith": [
-			"Airita"
-		]
+			"ita airw",
+			"alitalia",
+			"www.itaspa",
+			"ita spa",
+			"ita sp "
+		],
+		"category": "Flight"
 	},
 	{
 		"name": "China Southern Airlines",
@@ -860,7 +1214,8 @@
 	{
 		"name": "Air Baltic",
 		"mccs": [
-			4511
+			4511,
+			3304
 		],
 		"category": "Flight",
 		"startsWith": [
@@ -885,7 +1240,10 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"FLYNORSE"
+			"FLYNORSE",
+			"norse atlantic",
+			"n0 norse",
+			"z0 norse"
 		]
 	},
 	{
@@ -923,11 +1281,25 @@
 	{
 		"name": "GOL Airlines",
 		"unambiguousMcc": 3247,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"gol linhas",
+			"gol airl"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Azul Brazilian Airlines",
 		"unambiguousMcc": 3300,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"azul linhas",
+			"azul braz"
+		],
 		"category": "Flight"
 	},
 	{
@@ -943,11 +1315,23 @@
 	{
 		"name": "Air Mauritius",
 		"unambiguousMcc": 3298,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"air mauritius"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Alaska Airlines",
 		"unambiguousMcc": 3256,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"alaska air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -978,12 +1362,19 @@
 		],
 		"category": "Flight",
 		"startsWith": [
-			"BOLIVIANA"
+			"BOLIVIANA",
+			"boa          ob"
 		]
 	},
 	{
 		"name": "Caribbean Airlines",
 		"unambiguousMcc": 3234,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"caribbean air"
+		],
 		"category": "Flight"
 	},
 	{
@@ -999,6 +1390,12 @@
 	{
 		"name": "Air Algerie",
 		"unambiguousMcc": 3021,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"air algerie"
+		],
 		"category": "Flight"
 	},
 	{
@@ -1014,31 +1411,67 @@
 	{
 		"name": "Southwest Airlines",
 		"unambiguousMcc": 3066,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"southwest air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Sun Country Airlines",
 		"unambiguousMcc": 3069,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"sun country air"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Luxair",
 		"unambiguousMcc": 3146,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"luxair"
+		],
 		"category": "Flight"
 	},
 	{
 		"name": "Air Arabia",
 		"unambiguousMcc": 3236,
-		"category": "Flight"
+		"category": "Flight",
+		"startsWith": [
+			"air arabia"
+		],
+		"mccs": [
+			4511
+		]
 	},
 	{
 		"name": "Tarom",
 		"unambiguousMcc": 3297,
-		"category": "Flight"
+		"category": "Flight",
+		"mccs": [
+			"4511"
+		],
+		"startsWith": [
+			"tarom "
+		]
 	},
 	{
 		"name": "Wideroe",
 		"unambiguousMcc": 3299,
+		"mccs": [
+			4511
+		],
+		"startsWith": [
+			"wideroe"
+		],
 		"category": "Flight"
 	},
 	{
@@ -1049,6 +1482,9 @@
 		"category": "Flight",
 		"contains": [
 			"blue air"
+		],
+		"excludes": [
+			"jetblue"
 		]
 	},
 	{
@@ -1069,16 +1505,24 @@
 		"category": "Flight",
 		"contains": [
 			"air transat"
+		],
+		"startsWith": [
+			"airtran a "
 		]
 	},
 	{
 		"name": "VietJet",
 		"mccs": [
-			4511
+			4511,
+			4722
 		],
 		"category": "Flight",
 		"contains": [
 			"vietjet"
+		],
+		"startsWith": [
+			"vj web ticket",
+			"vj app ticket"
 		]
 	},
 	{
@@ -1089,6 +1533,9 @@
 		"category": "Flight",
 		"startsWith": [
 			"volaris"
+		],
+		"contains": [
+			"transp volaris"
 		]
 	},
 	{
@@ -1099,6 +1546,9 @@
 		"category": "Flight",
 		"contains": [
 			"uzbekistan"
+		],
+		"startsWith": [
+			"uzairways.com"
 		]
 	},
 	{
@@ -1151,6 +1601,11 @@
 		"contains": [
 			"danish air transport",
 			"dat.dk"
+		],
+		"startsWith": [
+			"dat dk ",
+			"dat  bsp",
+			"dat eur"
 		]
 	},
 	{
@@ -1182,6 +1637,9 @@
 		"contains": [
 			"indigo",
 			"interglobe aviation"
+		],
+		"startsWith": [
+			"central wing, ground f"
 		]
 	},
 	{
@@ -1192,6 +1650,9 @@
 		"category": "Flight",
 		"contains": [
 			"neos"
+		],
+		"excludes": [
+			"aegean"
 		]
 	},
 	{
@@ -1222,6 +1683,9 @@
 		"category": "Flight",
 		"contains": [
 			"salam air"
+		],
+		"startsWith": [
+			"salamair"
 		]
 	},
 	{
@@ -1247,7 +1711,8 @@
 	{
 		"name": "Olympic Air",
 		"mccs": [
-			4511
+			4511,
+			"3031"
 		],
 		"category": "Flight",
 		"contains": [
@@ -1272,6 +1737,760 @@
 		"category": "Flight",
 		"startsWith": [
 			"thomas co"
+		]
+	},
+	{
+		"name": "Mavi Gok Airlines",
+		"mccs": [
+			4511
+		],
+		"category": "Flight",
+		"startsWith": [
+			"mavi gok"
+		]
+	},
+	{
+		"name": "Flair Airlines",
+		"mccs": [
+			4511
+		],
+		"category": "Flight",
+		"startsWith": [
+			"flair dir"
+		]
+	},
+	{
+		"name": "Cyprus Airways",
+		"mccs": [
+			4511
+		],
+		"category": "Flight",
+		"startsWith": [
+			"cyprus airways"
+		]
+	},
+	{
+		"name": "Amapola Flyg",
+		"mccs": [
+			4511
+		],
+		"category": "Flight",
+		"startsWith": [
+			"amapola flyg"
+		]
+	},
+	{
+		"name": "Lufttransport",
+		"mccs": [
+			4789
+		],
+		"category": "Flight",
+		"startsWith": [
+			"lufttransport"
+		]
+	},
+	{
+		"name": "Air Cairo",
+		"mccs": [
+			4511
+		],
+		"category": "Flight",
+		"startsWith": [
+			"aircairo",
+			"air cairo"
+		]
+	},
+	{
+		"name": "Cebu Pacific",
+		"mccs": [
+			3072
+		],
+		"category": "Flight",
+		"startsWith": [
+			"cebu air",
+			"cebu pacifi"
+		]
+	},
+	{
+		"name": "Scoot",
+		"mccs": [
+			4511
+		],
+		"category": "Flight",
+		"contains": [
+			"flyscoot"
+		],
+		"startsWith": [
+			"scoot pte"
+		]
+	},
+	{
+		"name": "Air Astana",
+		"mccs": [
+			"3068",
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"air astana"
+		]
+	},
+	{
+		"name": "Air Caraibes",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"air caraibes"
+		]
+	},
+	{
+		"name": "Air Montenegro",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"airmontenegro"
+		]
+	},
+	{
+		"name": "Air Seychelles",
+		"mccs": [
+			"3266"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"air seychell"
+		]
+	},
+	{
+		"name": "AnimaWings",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"anima wings"
+		],
+		"contains": [
+			"animawings"
+		]
+	},
+	{
+		"name": "Asiana Airlines",
+		"mccs": [
+			"3098"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"asiana air"
+		]
+	},
+	{
+		"name": "Avia.md",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"www avia md"
+		],
+		"contains": [
+			"avia.md"
+		]
+	},
+	{
+		"name": "Azores Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"sata internacional",
+			"azores airlines",
+			"sata azores",
+			"sata internatio"
+		]
+	},
+	{
+		"name": "Cambodia Angkor Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"cambodia angkor air"
+		]
+	},
+	{
+		"name": "Dan Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"dan air "
+		],
+		"contains": [
+			"ntp*danair"
+		]
+	},
+	{
+		"name": "Fiji Airways",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"fiji airways"
+		]
+	},
+	{
+		"name": "Georgian Airways",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"georgian airways",
+			"georgian-air"
+		],
+		"contains": [
+			"georgian-airways"
+		]
+	},
+	{
+		"name": "interCaribbean Airways",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"intercaribbe",
+			"intercaribbo"
+		]
+	},
+	{
+		"name": "Juneyao Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"contains": [
+			"juneyao"
+		]
+	},
+	{
+		"name": "Laser Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"laser airlines"
+		]
+	},
+	{
+		"name": "Nile Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"nile air"
+		]
+	},
+	{
+		"name": "Penzance Helicopters",
+		"mccs": [
+			"4789"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"penzance helicopters"
+		]
+	},
+	{
+		"name": "Sky Airline",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"sky airline"
+		]
+	},
+	{
+		"name": "SkyAlps",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"skyalps"
+		]
+	},
+	{
+		"name": "Smartwings",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"smartwings"
+		],
+		"contains": [
+			"www.smartwings"
+		]
+	},
+	{
+		"name": "T'way Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"t-way air",
+			"t'way air",
+			"t way air"
+		]
+	},
+	{
+		"name": "Virgin Australia",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"virgin au",
+			"virgin australia"
+		]
+	},
+	{
+		"name": "AirBorneo",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"airborneo-ec"
+		]
+	},
+	{
+		"name": "Avios Group (AGL) Limited",
+		"mccs": [
+			"8999"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"avios group eur"
+		]
+	},
+	{
+		"name": "Batik Air Malaysia",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"doku*batik air malaysi"
+		]
+	},
+	{
+		"name": "BLADE",
+		"mccs": [
+			"4789"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"blade nce-mcm"
+		]
+	},
+	{
+		"name": "Cabo Verde Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"cabo verde"
+		]
+	},
+	{
+		"name": "Centrum Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"centrumair"
+		]
+	},
+	{
+		"name": "Cinnamon Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"cinnamon air - ipg - u",
+			"cinnamon air-ipg-usd"
+		]
+	},
+	{
+		"name": "Corsair International",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"corsair"
+		]
+	},
+	{
+		"name": "Costa Rica Green Airways",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"costa rica green"
+		]
+	},
+	{
+		"name": "DAT",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"dat          dx"
+		]
+	},
+	{
+		"name": "Denver Air Connection",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"denver air connection"
+		]
+	},
+	{
+		"name": "Divi Divi Air",
+		"mccs": [
+			"4722"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"divi divi air n.v."
+		]
+	},
+	{
+		"name": "Edelweiss Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"edelweiss air ag"
+		]
+	},
+	{
+		"name": "Euroairlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"euroairlines"
+		]
+	},
+	{
+		"name": "Finistair",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"finistair"
+		]
+	},
+	{
+		"name": "Firefly",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"*firefly",
+			"firefly",
+			"fly firefly sdn bhd"
+		]
+	},
+	{
+		"name": "Fly540",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"pesapal-fivefortyavi"
+		]
+	},
+	{
+		"name": "FlyArystan",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"internet flyarystan"
+		]
+	},
+	{
+		"name": "Flynas",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"flynas company"
+		]
+	},
+	{
+		"name": "Frontier Airlines",
+		"mccs": [
+			"3132"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"frontier ai"
+		]
+	},
+	{
+		"name": "Garuda Indonesia",
+		"mccs": [
+			"3103"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"garuda indon",
+			"garudawebeur"
+		]
+	},
+	{
+		"name": "Japan Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"japan airlines domestic"
+		]
+	},
+	{
+		"name": "Jettime",
+		"mccs": [
+			"4722"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"paxport jettime"
+		]
+	},
+	{
+		"name": "JSX",
+		"mccs": [
+			"4722"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"jsx air"
+		]
+	},
+	{
+		"name": "La Compagnie",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"la compagnie",
+			"lacompagnie.com"
+		]
+	},
+	{
+		"name": "LEAV Aviation",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"leav.com"
+		]
+	},
+	{
+		"name": "LIAT (2020) Limited",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"liat (2020) ltd"
+		]
+	},
+	{
+		"name": "Peach",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"peach aviation limited"
+		]
+	},
+	{
+		"name": "Porter Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"porter airlines"
+		]
+	},
+	{
+		"name": "Skytrans",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"skytrans"
+		]
+	},
+	{
+		"name": "SkyUp Airlines (SkyUp MT)",
+		"mccs": [
+			"4722"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"nnt*skyup aero"
+		]
+	},
+	{
+		"name": "Sterling Airways (Aleutian Airways)",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"sterling airways dba aleu"
+		]
+	},
+	{
+		"name": "Sunrise Airways",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"sunrise"
+		]
+	},
+	{
+		"name": "Surinam Airways",
+		"mccs": [
+			"3129"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"surinam air"
+		]
+	},
+	{
+		"name": "Tashi Air (Bhutan Airlines)",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"raz*tashi air private l"
+		]
+	},
+	{
+		"name": "Thai Lion Air",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"www.2c2p.com*thai lion ai"
+		]
+	},
+	{
+		"name": "TransNusa",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"dei*transnusa"
+		]
+	},
+	{
+		"name": "Trinity Airways",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"tway air"
+		]
+	},
+	{
+		"name": "Twin Jet",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"twin jet"
+		]
+	},
+	{
+		"name": "US-Bangla Airlines",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"us-bangla airlines"
+		]
+	},
+	{
+		"name": "Viva Aerobus",
+		"mccs": [
+			"4511"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"vivaaerob"
+		]
+	},
+	{
+		"name": "Westwind Air Service",
+		"mccs": [
+			"7991"
+		],
+		"category": "Flight",
+		"startsWith": [
+			"fh* westwind air servi"
 		]
 	}
 ]
